@@ -6,6 +6,10 @@ Nine worked problems in production planning, scheduling, energy, finance and fac
 
 For my own research, see [my papers](https://dare-badejo-001.github.io/research/).
 
+<img src="images/facility-location.png" width="49%" alt="Two hundred customers on a map, each joined to one of the facilities the model chose to open."> <img src="images/power-network.png" width="49%" alt="A power network drawn as circles joined by lines, with the generators in color.">
+
+*Left: which sites to open for 200 customers. Right: the power network used in the dispatch problem. Both are saved results from the notebooks.*
+
 ## Notebooks
 
 | Notebook | The question | Original |
@@ -31,6 +35,12 @@ In the machine scheduling notebook, seven jobs share one machine and each has a 
 | First in, first out | 31 |
 | Earliest due date | 27 |
 | Optimized | 16 |
+
+## Planning the charging stops
+
+The electric vehicle notebook plans a 2,000 km drive. The lower chart is the battery level: it falls as the car drives and jumps at each charging stop.
+
+<img src="images/ev-charging.png" width="100%" alt="Top: charging stations along the route and their charging rates. Bottom: battery level over the drive, staying between the lower and upper limits.">
 
 ## Running them
 
